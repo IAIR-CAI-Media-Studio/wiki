@@ -1,0 +1,10 @@
+title: IAIR&CAI 新媒体工作室
+description: 工作室运营与技术经验 Wiki
+theme: just-the-docs
+lang: zh-CN
+url: https://iair-cai-media-studio.github.io
+baseurl: /wiki
+search_enabled: true
+aux_links:
+  工作室 Toolbox: https://github.com/IAIR-CAI-Media-Studio/toolbox
+exclude: [README.md]
